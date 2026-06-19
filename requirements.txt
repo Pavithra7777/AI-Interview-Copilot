@@ -1,0 +1,5 @@
+flask
+groq
+bcrypt
+PyPDF2
+python-dotenv
